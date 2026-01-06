@@ -1,0 +1,115 @@
+/* CTA Section Styles */
+
+.cta {
+  width: 100%;
+  background: var(--bg-secondary);
+}
+
+.cta__card {
+  position: relative;
+  background: linear-gradient(135deg, var(--primary-600) 0%, var(--primary-800) 100%);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-12) var(--space-8);
+  text-align: center;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .cta__card {
+    padding: var(--space-16) var(--space-12);
+  }
+}
+
+.cta__content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta__title {
+  color: var(--text-inverse);
+  margin-bottom: var(--space-4);
+}
+
+.cta__subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--primary-100);
+  margin-bottom: var(--space-8);
+  line-height: var(--line-height-relaxed);
+}
+
+.cta__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.cta__actions .btn--primary {
+  background: var(--bg-primary);
+  color: var(--primary-700);
+  border-color: var(--bg-primary);
+}
+
+.cta__actions .btn--primary:hover:not(:disabled) {
+  background: var(--gray-100);
+  box-shadow: var(--shadow-xl);
+}
+
+.cta__note {
+  font-size: var(--font-size-sm);
+  color: var(--primary-200);
+}
+
+/* Features List */
+.cta__features {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .cta__features {
+    flex-direction: row;
+    justify-content: center;
+    gap: var(--space-6);
+  }
+}
+
+.cta__feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--primary-100);
+}
+
+.cta__feature svg {
+  color: var(--success-400);
+}
+
+/* Background Decorations */
+.cta__bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.cta__bg-circle--1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  right: -100px;
+}
+
+.cta__bg-circle--2 {
+  width: 200px;
+  height: 200px;
+  bottom: -50px;
+  left: -50px;
+}

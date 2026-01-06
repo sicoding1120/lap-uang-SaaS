@@ -1,0 +1,38 @@
+/* Card Component Styles */
+
+.card {
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-base);
+}
+
+/* Variants */
+.card--default {
+  background: var(--bg-primary);
+}
+
+.card--elevated {
+  box-shadow: var(--shadow-lg);
+}
+
+.card--elevated:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-4px);
+}
+
+.card--bordered {
+  border: 1px solid var(--gray-200);
+}
+
+/* Padding */
+.card--padding-sm {
+  padding: var(--space-4);
+}
+
+.card--padding-md {
+  padding: var(--space-6);
+}
+
+.card--padding-lg {
+  padding: var(--space-8);
+}
